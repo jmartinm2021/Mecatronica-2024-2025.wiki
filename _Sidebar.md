@@ -2,6 +2,7 @@
 * [Home](https://github.com/jmartinm2021/Mecatronica-2024-2025/wiki)
 
 **Proyecto**
+* [Diseño 3D Artístico]()
 
 **Laboratorios**
 * [L1: Github y VSCode](https://github.com/jmartinm2021/Mecatronica-2024-2025/wiki/L1:-Github-y-VSCode)
