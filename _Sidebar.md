@@ -4,7 +4,7 @@
 **Proyecto**
 
 **Laboratorios**
-* [L1: Github y VSCode]()
+* [L1: Github y VSCode](https://github.com/jmartinm2021/Mecatronica-2024-2025/wiki/L1:-Github-y-VSCode)
 * [L2: Markdown y Github Wiki]()
 * [L3: Diseño 2D. Inkscape]()
 * [L4: Tutorial Inkscape]()
