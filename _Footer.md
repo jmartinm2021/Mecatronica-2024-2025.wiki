@@ -1,1 +1,1 @@
-[Laboratorio 3: Diseño 2D. Inkscape](https://github.com/jmartinm2021/Mecatronica-2024-2025/tree/main/L3)
+.
