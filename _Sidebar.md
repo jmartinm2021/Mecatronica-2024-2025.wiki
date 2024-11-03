@@ -4,4 +4,8 @@
 **Proyecto**
 
 **Laboratorios**
-* [L1:]()
+* [L1: Github y VSCode]()
+* [L2: Markdown y Github Wiki]()
+* [L3: Diseño 2D. Inkscape]()
+* [L4: Tutorial Inkscape]()
+* [L5: Técnicas de diseño 2D]()
