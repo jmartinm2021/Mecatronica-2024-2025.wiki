@@ -19,4 +19,3 @@
 * [L12: Garras Mecánicas Paralelas](https://github.com/jmartinm2021/Mecatronica-2024-2025/wiki/L12:-Garras-Mec%C3%A1nicas-Paralelas)
 * [L13: PCBs‐Placas de circuito impreso](https://github.com/jmartinm2021/Mecatronica-2024-2025/wiki/L13:-PCBs%E2%80%90Placas-de-circuito-impreso)
 * [L14: Tutorial de Kicad](https://github.com/jmartinm2021/Mecatronica-2024-2025/wiki/L14:-Tutorial-de-Kicad)
-* [L15: Diseño digital. FPGAs Libres. Icestudio](https://github.com/jmartinm2021/Mecatronica-2024-2025/wiki/L15:-Dise%C3%B1o-digital.-FPGAs-Libres.-Icestudio)
