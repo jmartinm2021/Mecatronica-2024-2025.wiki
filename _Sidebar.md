@@ -20,5 +20,5 @@
 * [L13: PCBs‐Placas de circuito impreso](https://github.com/jmartinm2021/Mecatronica-2024-2025/wiki/L13:-PCBs%E2%80%90Placas-de-circuito-impreso)
 * [L14: Tutorial de Kicad](https://github.com/jmartinm2021/Mecatronica-2024-2025/wiki/L14:-Tutorial-de-Kicad)
 * [L15: FPGAs Libres. Icestudio]
-* [L16: Diseño digital (II): Domadores de bits]
+* [L16: Diseño digital (II): Domadores de bits](https://github.com/jmartinm2021/Mecatronica-2024-2025/wiki/L16:-Dise%C3%B1o-digital-(II):-Domadores-de-bits)
 * [L17: Diseño digital (III): Señales y tiempo](https://github.com/jmartinm2021/Mecatronica-2024-2025/wiki/L17:-Dise%C3%B1o-digital-(III):-Se%C3%B1ales-y-tiempo)
