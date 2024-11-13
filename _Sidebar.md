@@ -21,4 +21,4 @@
 * [L14: Tutorial de Kicad](https://github.com/jmartinm2021/Mecatronica-2024-2025/wiki/L14:-Tutorial-de-Kicad)
 * [L15: FPGAs Libres. Icestudio]
 * [L16: Diseño digital (II): Domadores de bits]
-* [L17: Diseño digital (III): Señales y tiempo]
+* [L17: Diseño digital (III): Señales y tiempo](https://github.com/jmartinm2021/Mecatronica-2024-2025/wiki/L17:-Dise%C3%B1o-digital-(III):-Se%C3%B1ales-y-tiempo)
