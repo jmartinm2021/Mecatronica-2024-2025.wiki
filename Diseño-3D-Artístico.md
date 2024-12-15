@@ -1,4 +1,4 @@
-## Bitacora
+## Bitacora del modelado en Blender
 ### Dia 1
 Diseño de la cabeza del robot con los detalles y todo
 ![Cabeza](https://github.com/jmartinm2021/Proyecto-Mecatronica/blob/main/media/3D_Dia0_1.jpeg)
